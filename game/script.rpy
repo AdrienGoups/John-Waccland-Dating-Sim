@@ -3,7 +3,7 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define e = Character("Eileen")
+define jw = Character("John Waccland", who_color="#79db9a")
 
 
 # The game starts here.
@@ -24,9 +24,7 @@ label start:
 
     # These display lines of dialogue.
 
-    e "You've created a new Ren'Py game."
-
-    e "Once you add a story, pictures, and music, you can release it to the world!"
+    jw "Hey man, your feet smell lovely today."
 
     # This ends the game.
 
